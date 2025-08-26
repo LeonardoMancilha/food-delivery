@@ -5,7 +5,6 @@ The goal is to build a Food Delivery App using JavaScript and React, with tests 
 
 # Features
 
-- Browse a list of restaurants and food items
 - View details of a selected food item
 - Add and remove items from the shopping cart
 - Display cart summary with total price
