@@ -11,7 +11,6 @@ The goal is to build a Food Delivery App using JavaScript and React, with tests 
 - Place a simple order (checkout simulation)
 - Basic automated tests with Jest and React Testing Library
 
-
 # 🛠️ Technologies
 
 - React
@@ -31,7 +30,7 @@ The goal is to build a Food Delivery App using JavaScript and React, with tests 
 # 📂 Project Structure (to be updated)
 
 ```bash
-/src 
+/src
   /components
   /pages
   /hooks
@@ -42,21 +41,25 @@ The goal is to build a Food Delivery App using JavaScript and React, with tests 
 # How to Run
 
 1. Clone this repository:
+
 ```bash
 git clone https://github.com/LeonardoMancilha/food-delivery.git
 ```
 
 2. Install the dependencies:
+
 ```bash
 npm install
 ```
 
 3. Run the project
+
 ```bash
 npm start
 ```
 
 4. Run the tests:
+
 ```bash
 npm test
 ```

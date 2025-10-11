@@ -1,0 +1,154 @@
+.navbar {
+  display: flex;
+  align-items: center;
+  width: 90%;
+  margin: auto;
+}
+
+.navbar nav {
+  flex-grow: 1;
+  text-align: center;
+}
+
+.navbar ul {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+a {
+  text-decoration: none;
+  color: black;
+}
+
+.navbar ul li {
+  padding: 10px;
+  margin: 0 10px;
+  position: relative;
+  padding-bottom: 5px;
+}
+
+.navbar li::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: 0;
+  height: 2px;
+  background-color: #ee5050;
+  transition: all 0.3s ease;
+  transform: translateX(-50%);
+}
+
+/* O efeito do hover */
+.navbar li:hover::after {
+  width: 100%; /* Aumenta a largura para 100% ao passar o mouse */
+}
+
+.menu {
+  display: none;
+}
+
+.image {
+  max-width: 200px;
+  width: 100%;
+  height: auto; /* I did it to keep the original proportion */
+  cursor: pointer;
+}
+
+.navbar img:not(.image) {
+  margin: 10px;
+  width: 24px;
+  height: 24px;
+  cursor: pointer;
+}
+
+button {
+  border-radius: 15px;
+  font-size: 16px;
+  border: none;
+  background-color: #fff;
+  border-style: solid;
+  border-color: rgb(226, 89, 89);
+  cursor: pointer;
+  margin: 15px;
+  padding: 12px;
+  width: 100px;
+}
+
+button:hover {
+  background-color: rgb(223, 21, 21);
+  transition: 0.3s ease;
+  color: white;
+}
+
+@media screen and (max-width: 770px) {
+  .navbar img:not(.image),
+  button {
+    display: none;
+  }
+
+  .showNav {
+    display: flex;
+    position: relative;
+    top: 60px;
+    flex-direction: column;
+    align-items: flex-end;
+    margin-top: 20px;
+    background-color: #ffffff;
+    z-index: 10;
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+    transition:
+      opacity 0.3s ease-in-out,
+      transform 0.3s ease-in-out;
+  }
+
+  .navbar {
+    margin: 0;
+  }
+
+  .navbar ul {
+    flex-direction: column;
+  }
+
+  .hideNav {
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-20px);
+    transition:
+      opacity 0.3s ease-in-out,
+      transform 0.3s ease-in-out;
+  }
+
+  .menu {
+    display: block;
+    cursor: pointer;
+    transition: transform 0.2s ease-in-out;
+  }
+
+  .menu[class*="fa-xmark"]:hover {
+    transform: translateY(-5px);
+  }
+
+  .menu[class*="fa-bars"]:hover {
+    transform: translateY(-5px);
+  }
+}
+
+@media screen and (max-width: 350px) {
+  .image {
+    max-width: 160px;
+  }
+}
+
+@media screen and (min-width: 769px) {
+  .navbar nav {
+    display: block; /* Garante que a navbar está visível em telas grandes */
+    opacity: 1;
+    visibility: visible;
+  }
+}
